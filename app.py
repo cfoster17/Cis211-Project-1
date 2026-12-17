@@ -11,9 +11,27 @@ st.set_page_config(page_title="Learning Portfolio", layout="centered")
 def home_page():
     st.title("Learning Portfolio")
     st.caption("Student demonstration. Use a fictional persona or a public alias.")
-    # TODO 3: Add your introduction, a list of at least four skills displayed
-    # with a loop, and a profile dictionary with three labeled key-value pairs.
-    st.info("Starter Home page: replace this message with your content.")
+    st.write(
+        "Welcome to my learning portfolio! This app highlights my Python and "
+        "Streamlit coursework, along with an interactive event planner."
+    )
+    profile = {
+        "Persona": "Jordan Taylor",
+        "Focus": "Python & Web Apps",
+        "Location": "Brooklyn, NY",
+    }
+    st.subheader("Profile")
+    for label, value in profile.items():
+        st.write(f"**{label}:** {value}")
+    skills = [
+        "Python programming",
+        "Streamlit web apps",
+        "Data analysis",
+        "Git & GitHub",
+    ]
+    st.subheader("Skills")
+    for skill in skills:
+        st.write(f"- {skill}")
 
 
 def coursework_page():
